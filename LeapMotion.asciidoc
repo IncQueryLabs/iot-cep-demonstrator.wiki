@@ -1,0 +1,17 @@
+# Leap Motion
+
+## Leap Motion SDK installation on Linux
+
+. Download the https://developer.leapmotion.com/v2[V2 Desktop SDK] (registration needed)
+
+. Run the _scripts/setup-leapsdk-linux.sh_ script: `$ sudo ./setup-leapsdk-linux.sh _<path-to-downloaded-tar>_`
+
+** This will untar and install leap motion SDK and placed native libraries in */opt/leapmotion* folder.
+
+. Start / Stop Leap deamon:
+`$ service leapd [start | stop]`
+
+## Related sites
+* https://developer.leapmotion.com/documentation/index.html?proglang=current[Developer documentation]
+* http://blog.leapmotion.com/hardware-to-software-how-does-the-leap-motion-controller-work/[How does it work]
+* http://www.cs.put.poznan.pl/wjaskowski/pub/theses/LeapGesture_BScThesis.pdf[Related thesis]
