@@ -2,8 +2,6 @@
 
 ## Install ZeroMQ library
 
-*
-
 ## Install JZMQ - Java binging for ZeroMQ
 
 * Source: https://github.com/zeromq/jzmq
