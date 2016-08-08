@@ -2,15 +2,18 @@
 
 ## Install ZeroMQ library
 
+* Source: http://zeromq.org/intro:get-the-software
+
 ## Install JZMQ - Java binging for ZeroMQ
 
 * Source: https://github.com/zeromq/jzmq
 
-
 ## ZeroMQ tooling
 
-* https://github.com/zeromq/zproject[ZProject]
-
+* https://github.com/swansontec/zmq-spy[zmq-spy] - simple command line application to spying a zmq socket
+** Compatilble socket types: REQ, REP, DEALER, and ROUTER
+* https://github.com/flyte/zmcat[ZMCat] - python command line tool
+* https://github.com/zeromq/zproject[ZProject] - project generation
 
 ## Related articles
 
