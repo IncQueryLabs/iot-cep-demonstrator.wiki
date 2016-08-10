@@ -15,3 +15,6 @@
 * https://developer.leapmotion.com/documentation/index.html?proglang=current[Developer documentation]
 * http://blog.leapmotion.com/hardware-to-software-how-does-the-leap-motion-controller-work/[How does it work]
 * http://www.cs.put.poznan.pl/wjaskowski/pub/theses/LeapGesture_BScThesis.pdf[Related thesis]
+
+## Known issues:
+* https://community.leapmotion.com/t/crash-in-libleap-dylib-when-calling-controller-addlistener/905[jvm crash caused by listener]
