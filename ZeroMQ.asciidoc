@@ -8,6 +8,15 @@
 
 * Source: https://github.com/zeromq/jzmq
 
+## JZMQ-API - abstracting over ZMQ protocol implementation
+
+* Source: https://github.com/zeromq/jzmq-api
+
+## JS libraries
+
+* https://github.com/zeromq/JSMQ
+* https://github.com/zeromq/zwssock
+
 ## ZeroMQ tooling
 
 * https://github.com/swansontec/zmq-spy[zmq-spy] - simple command line application to spying a zmq socket

@@ -1,0 +1,27 @@
+## Development environment setup - Eclipse
+
+### Install Eclipse Modeling Tools - Neon Release (4.6.0)
+
+* Download & run https://eclipse.org/downloads/[eclipse installer]
+* Select Eclipse Modeling Tools
+
+### Install Viatra-CEP
+
+* Follow the instructions in the https://wiki.eclipse.org/VIATRA/CEP#Installation[installation guide].
+** The demo was created with _Viatra CEP 0.14_ version.
+
+### Install Drools Fusion
+
+* Select the following items form http://download.jboss.org/drools/release/6.4.0.Final/org.drools.updatesite/[Drools 6.4.0.Final update site]:
+** JBoss Drools Core 6.4.0.Final
+** JBoss Drools Core Developer Resources 6.4.0.Final
+
+## Third party library & driver installation
+
+* LeapMotion driver & SDK - Linux
+
+* LeapMotion driver & SDK - Windows
+
+
+
+## Frame stream implementation
