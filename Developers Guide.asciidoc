@@ -28,10 +28,25 @@
 
 ### ZeroMQ installation
 
-http://zeromq.org/intro:get-the-software[Native library] and https://github.com/zeromq/jzmq[Java binding] installation needed.
+* http://zeromq.org/intro:get-the-software[Native library] and https://github.com/zeromq/jzmq[Java binding] installation needed.
 
 ### Protobuf installation
 
-Follow the https://github.com/google/protobuf[Protocol Compiler] installation guide.
+* Follow the https://github.com/google/protobuf[Protocol Compiler] installation guide.
 
 ## Frame stream implementation
+
+To create new frame stream you only need to inherit your stream handler class from _AbstractProtoFrameStream_ and implement the _processFrame_ method.
+After you start the component the _processFrame_ will be called if a new frame arrived from the LeapMotion controller.
+
+## Run configurations
+
+* *IoT CEP Demo - LeapMotion - Record* -- start LeapMotion controller application in record mode.
+** -record <path to output directory>
+
+* *IoT CEP Demo - LeapMotion - Replay* -- start LeapMotion controller application in replay mode.
+** -replay <path to _.lmstream_ file>
+
+* *IoT CEP Demo - Drools* -- start the Drools Fusion component
+
+* *IoT CEP Demo - Viatra CEP* -- start the Viatra CEP component
