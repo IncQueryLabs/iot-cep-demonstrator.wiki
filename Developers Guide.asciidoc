@@ -18,10 +18,20 @@
 
 ## Third party library & driver installation
 
-* LeapMotion driver & SDK - Linux
+### LeapMotion driver & SDK
 
-* LeapMotion driver & SDK - Windows
+* Installation on Linux
+** Follow the instructions on link:LeapMotion.asciidoc[LeapMotion notes] page.
 
+* Installation on Windows
+** https://developer.leapmotion.com/v2?id=skeletal-beta&platform=windows&version=2.3.1.31549[Download] & install the latest SDK version
 
+### ZeroMQ installation
+
+http://zeromq.org/intro:get-the-software[Native library] and https://github.com/zeromq/jzmq[Java binding] installation needed.
+
+### Protobuf installation
+
+Follow the https://github.com/google/protobuf[Protocol Compiler] installation guide.
 
 ## Frame stream implementation
