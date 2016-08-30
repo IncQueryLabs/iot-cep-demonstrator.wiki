@@ -34,7 +34,7 @@
 
 * Follow the https://github.com/google/protobuf[Protocol Compiler] installation guide.
 
-## Frame stream implementation
+## Frame stream processor
 
 To create new frame stream you only need to inherit your stream handler class from _AbstractProtoFrameStream_ and implement the _processFrame_ method.
 After you start the component the _processFrame_ will be called if a new frame arrived from the LeapMotion controller.
@@ -42,11 +42,13 @@ After you start the component the _processFrame_ will be called if a new frame a
 ## Run configurations
 
 * *IoT CEP Demo - LeapMotion - Record* -- start LeapMotion controller application in record mode.
-** -record <path to output directory>
+** *-record* _<path to output directory>_
+** *-fps* _<1-150>_ -- transmit stream with the given frame per second
+
+_Note: The frame stream always be recorded with the maximum FPS available through Leap Motion controller. The *-fps* parameter only impact the publishing frequency to processing components._
 
 * *IoT CEP Demo - LeapMotion - Replay* -- start LeapMotion controller application in replay mode.
-** -replay <path to _.lmstream_ file>
-
+** *-replay* _<path to _.lmstream_ file>_
+** *-fps* _<1-150>_ -- replay stream with the given frame per second
 * *IoT CEP Demo - Drools* -- start the Drools Fusion component
-
 * *IoT CEP Demo - Viatra CEP* -- start the Viatra CEP component
