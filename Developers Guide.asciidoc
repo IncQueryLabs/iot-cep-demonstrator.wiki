@@ -1,0 +1,56 @@
+## Development environment setup - Eclipse
+
+### Install Eclipse Modeling Tools - Neon Release (4.6.0)
+
+* Download & run https://eclipse.org/downloads/[eclipse installer]
+* Select Eclipse Modeling Tools
+
+* Install m2e Maven Integration for Eclipse
+
+### Install Viatra-CEP
+
+* Follow the instructions in the https://wiki.eclipse.org/VIATRA/CEP#Installation[installation guide].
+** The demo was created with _Viatra CEP 0.14_ version.
+
+### Install Drools Fusion
+
+* Select the following items form http://download.jboss.org/drools/release/6.4.0.Final/org.drools.updatesite/[Drools 6.4.0.Final update site]:
+** JBoss Drools Core 6.4.0.Final
+** JBoss Drools Core Developer Resources 6.4.0.Final
+
+## Third party library & driver installation
+
+### LeapMotion driver & SDK
+
+* Installation on Linux
+** Follow the instructions on link:LeapMotion.asciidoc[LeapMotion notes] page.
+
+* Installation on Windows
+** https://developer.leapmotion.com/v2?id=skeletal-beta&platform=windows&version=2.3.1.31549[Download] & install the latest SDK version
+
+### ZeroMQ installation
+
+* http://zeromq.org/intro:get-the-software[Native library] and https://github.com/zeromq/jzmq[Java binding] installation needed.
+
+### Protobuf installation
+
+* Follow the https://github.com/google/protobuf[Protocol Compiler] installation guide.
+
+## Frame stream processor
+
+To create new frame stream you only need to inherit your stream handler class from _AbstractProtoFrameStream_ and implement the _processFrame_ method.
+After you start the component the _processFrame_ will be called if a new frame arrived from the LeapMotion controller.
+
+## Run configurations
+
+* *IoT CEP Demo - LeapMotion - Record* -- start LeapMotion controller application in record mode.
+** *-record* _<path to output directory>_
+** *-fps* _<1-150>_ -- transmit stream with the given frame per second
+
+_Note: The frame stream always be recorded with the maximum FPS available through Leap Motion controller. The *-fps* parameter only impact the publishing frequency to processing components._
+
+* *IoT CEP Demo - LeapMotion - Replay* -- start LeapMotion controller application in replay mode.
+** *-replay* _<path to _.lmstream_ file>_
+** *-fps* _<1-150>_ -- replay stream with the given frame per second
+* *IoT CEP Demo - Drools* -- start the Drools Fusion component
+* *IoT CEP Demo - Viatra CEP* -- start the Viatra CEP component
