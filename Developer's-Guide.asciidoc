@@ -4,6 +4,7 @@
 
 * Download & run https://eclipse.org/downloads/[eclipse installer]
 * Select Eclipse Modeling Tools
+* Install m2e - Maven Integration for Eclipse
 
 ### Install Viatra-CEP
 
