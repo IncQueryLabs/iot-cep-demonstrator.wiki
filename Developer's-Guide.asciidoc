@@ -40,7 +40,7 @@
 To create new frame stream you only need to inherit your stream handler class from _AbstractProtoFrameStream_ and implement the _processFrame_ method.
 After you start the component the _processFrame_ will be called if a new frame arrived from the LeapMotion controller.
 
-## Run configurations
+## Run the demo
 
 * *IoT CEP Demo - LeapMotion - Record* -- start LeapMotion controller application in record mode.
 ** *-record* _<path to output directory>_
@@ -51,5 +51,12 @@ _Note: The frame stream always be recorded with the maximum FPS available throug
 * *IoT CEP Demo - LeapMotion - Replay* -- start LeapMotion controller application in replay mode.
 ** *-replay* _<path to _.lmstream_ file>_
 ** *-fps* _<1-150>_ -- replay stream with the given frame per second
+
+** Replay commands:
+*** *replay* - start continuous replay
+*** *pause*  - pause current replay
+*** *step*   - replay only the next frame from the current position
+*** *reset*  - Reset the replay - jump to the first frame
+
 * *IoT CEP Demo - Drools* -- start the Drools Fusion component
 * *IoT CEP Demo - Viatra CEP* -- start the Viatra CEP component
