@@ -11,6 +11,10 @@
 . Start / Stop Leap deamon:
 `$ service leapd [start | stop]`
 
+### Usage in Java projects
+
+* To use LeapMotion SDK from Java add the _/usr/leapmotion/LeapSDK/lib/LeapJava.jar_ to the project build path.
+
 ## Related sites
 * https://developer.leapmotion.com/documentation/index.html?proglang=current[Developer documentation]
 * http://blog.leapmotion.com/hardware-to-software-how-does-the-leap-motion-controller-work/[How does it work]
