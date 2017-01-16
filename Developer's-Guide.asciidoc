@@ -40,6 +40,13 @@
 To create new frame stream you only need to inherit your stream handler class from _AbstractProtoFrameStream_ and implement the _processFrame_ method.
 After you start the component the _processFrame_ will be called if a new frame arrived from the LeapMotion controller.
 
+## Build 
+
+Run maven build:
+```
+mvn -P eclipse clean verify
+```
+
 ## Run the demo
 
 * *IoT CEP Demo - LeapMotion - Record* -- start LeapMotion controller application in record mode.
