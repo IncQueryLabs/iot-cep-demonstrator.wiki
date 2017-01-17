@@ -21,9 +21,9 @@
 
 * Download the https://github.com/IncQueryLabs/iot-cep-demostrator/blob/master/parent/com.incquerylabs.iot.parent/iot-cep-demo.setup[Oomph Setup]
 
-* Start eclipse the installer and select Eclipse Modeling Tools (Neon)
+* Start the eclipse installer and select Eclipse Modeling Tools (Neon)
 
-* Switch to Advanced mode
+* Switch to advanced mode
 
 * Import the downloaded setup (with green add button)
 
