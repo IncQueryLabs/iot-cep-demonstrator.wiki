@@ -17,6 +17,18 @@
 ** JBoss Drools Core 6.4.0.Final
 ** JBoss Drools Core Developer Resources 6.4.0.Final
 
+### Install with Oomph
+
+* Download the https://github.com/IncQueryLabs/iot-cep-demostrator/blob/master/parent/com.incquerylabs.iot.parent/iot-cep-demo.setup[Oomph Setup]
+
+* Start eclipse the installer and select Eclipse Modeling Tools (Neon)
+
+* Switch to Advanced mode
+
+* Import the downloaded setup (with green add button)
+
+* Check related paths and finish the installation
+
 ## Third party library & driver installation
 
 ### LeapMotion driver & SDK
