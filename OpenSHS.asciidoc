@@ -2,18 +2,18 @@
 Open Smart Home Simulator
 
 ## Dependencies:
-	blender
+	* *blender*
 
 ## Start:
 ```
 cd app/
 python openshs start -c morning
 ```
-Pressing *p*, will start the simulation. Some objects can be interacted by clicking on them.
+Pressing *P*, will start the simulation. Some objects can be interacted by clicking on them.
 
 ## Interactable objects:
 
-.kitchen
+. kitchen
 * door
 ** open
 ** close
@@ -29,7 +29,7 @@ Pressing *p*, will start the simulation. Some objects can be interacted by click
 ** on
 ** off
 
-.bedroom
+. bedroom
 * door
 ** open
 ** close
@@ -45,7 +45,7 @@ Pressing *p*, will start the simulation. Some objects can be interacted by click
 ** open
 ** close
 
-.bathroom
+. bathroom
 * door
 ** open
 ** close
@@ -55,7 +55,7 @@ Pressing *p*, will start the simulation. Some objects can be interacted by click
 ** on
 ** off
 
-.corridor
+. corridor
 * front door
 ** open
 ** close
@@ -65,7 +65,7 @@ Pressing *p*, will start the simulation. Some objects can be interacted by click
 ** on
 ** off
 
-.livingroom
+. livingroom
 * lamp
 ** on
 ** off
@@ -73,7 +73,7 @@ Pressing *p*, will start the simulation. Some objects can be interacted by click
 ** on
 ** off
 
-.workroom
+. workroom
 * door
 ** open
 ** close
