@@ -73,7 +73,7 @@ Pressing *P*, will start the simulation. Some objects can be interacted by click
 
 | tv | channel |
 | --- | --- |
-| <ul><li>ON</li><li>OFF</li></ul> | <ul><li><b>in:</b> out/screen/state</li><li><b>out:</b> in/screen/command</li></ul> |
+| ON/OFF| in: out/screen/state out: in/screen/command |
 
 . workroom
 * door
