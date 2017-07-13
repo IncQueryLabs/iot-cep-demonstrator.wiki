@@ -2,6 +2,7 @@
 Open Smart Home Simulator
 
 ## Dependencies:
+	* *python*
 	* *blender*
 
 ## Start:
@@ -69,9 +70,15 @@ Pressing *P*, will start the simulation. Some objects can be interacted by click
 * lamp
 ** on
 ** off
-* tv
+[cols="2*"]
+|===
+|* tv
 ** on
 ** off
+|* *channel*
+** in: out/screen/state
+** out: in/screen/command
+|===
 
 . workroom
 * door
