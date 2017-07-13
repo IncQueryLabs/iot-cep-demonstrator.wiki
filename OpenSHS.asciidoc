@@ -70,15 +70,10 @@ Pressing *P*, will start the simulation. Some objects can be interacted by click
 * lamp
 ** on
 ** off
-[cols="2*"]
-|===
-|* tv
-** on
-** off
-|* *channel*
-** in: out/screen/state
-** out: in/screen/command
-|===
+
+| tv | channel |
+| --- | --- |
+| <ul><li>ON</li><li>OFF</li></ul> | <ul><li><b>in:</b> out/screen/state</li><li><b>out:</b> in/screen/command</li></ul> |
 
 . workroom
 * door
