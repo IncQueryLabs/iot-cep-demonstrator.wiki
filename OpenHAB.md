@@ -28,7 +28,7 @@ After the setup was successful, the UI-s should be available.
 #### If the **Rules** menu item not available in your current installation, you should install it
 	1. **Add-ons --> **Misc** --> **Rule Engine (Experimental)** --> install (Maybe the installation circle won't stop, but its already installed, just reload)
 	2. You should see the Rules menu Item now, if not, then reload page. (There was a problem for me, in the 2.0 version, for not showing, but in 2.1 it works fine) 
-	![alt text](http://docs.openhab.org/configuration/images/rules_ng_new_rule.png)
+![alt text](http://docs.openhab.org/configuration/images/rules_ng_new_rule.png)
 
 #### There are two item linking modes, can be changed via **Configuration** --> **System** --> **ItemLinking**. 
  	1. If Simple Mode is switched ON, when adding a new Thing, corresponding items will be automaticly created, however manual item adding is disabled.
@@ -46,6 +46,7 @@ After the setup was successful, the UI-s should be available.
 
 ### HABPanel usage information.
 This is the most commonly used UI to interact with items in OpenHAB. 
+
 	1. The UI is organized into different dashboards (for eg. ground floor, upper floor)
 	2. Dashboards contains widgets, which can control Items, display data from them or navigate to another dashboard.
 	3. By default, the dashboards are persisted into the local web storage, which means, its browser and device specific. Persistance can be changed, in the advanced settings, to save to the OpenHAB configuration file (Recommended). It stores them in **userdata/config/org/openhab/habpanel.config**. If you change the config file to a new one, you should choose in the advanced settings, to load that panel configuration.
