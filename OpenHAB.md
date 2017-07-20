@@ -1,0 +1,57 @@
+# OpenHAB
+Open Home Automation Bus
+
+## Install
+
+Install OpenHAB for your platform. For linux, installation is recommended from package repository. Additional steps are not required.
+[Installation](http://docs.openhab.org/installation/)
+
+## Setup
+After installation, start yourt OpenHAB instance, as described in the installation article.
+
+The link to your [OpenHAB](http://localhost:8080) (Maybe needs some time to load)
+
+If the installation was successful, you should see the package selection screen:
+![alt text](http://docs.openhab.org/tutorials/beginner/images/picture_01.jpg)
+
+Choose expert mode, then wait for it to setup.
+After the setup was successful, the UI-s should be available.
+
+
+
+
+### Paper UI usage information:
+
+#### Fetures:
+	1. Installing new bindings, UIs, services etc.
+	2. Adding/Deleting/Editing Things, and Items.
+	3. Adding/Deleting/Editing Rules.
+
+#### If the **Rules** menu item not available in your current installation, you should install it
+	1. **Add-ons --> **Misc** --> **Rule Engine (Experimental)** --> install (Maybe the installation circle won't stop, but its already installed, just reload)
+	2. You should see the Rules menu Item now, if not, then reload page. (There was a problem for me, in the 2.0 version, for not showing, but in 2.1 it works fine) 
+
+#### There are two item linking modes, can be changed via **Configuration** --> **System** --> **ItemLinking**. 
+ 	1. If Simple Mode is switched ON, when adding a new Thing, corresponding items will be automaticly created, however manual item adding is disabled.
+ 	2. If Simple Mode is swtiched OFF, when adding a new Thing, you have to setup manually, the corresponding things. If they don't exist, you even have to create them.
+
+#### Creating a new Item (only available if Simple Mode is off)
+	1. **Configuration** --> **Items** --> **Blue plus**
+	2. Name must be unique, no spaces allowed (The filed has input validation)
+	3. Label is the text, which will be displayed to the user. (Not required, but recommended)
+	4. Type can only be thefrom the given types, usually Switch. (For more information about types visit [ESH itmes documentation](http://www.eclipse.org/smarthome/documentation/concepts/items.html))
+
+#### Linking an existing Item, or creating a new Item to a channel of a Thing
+	1. **Configuration** --> **Things** --> Thing Name you have previously created --> Name of the Cannel --> Blue plus --> Choose an Item or create a new Item.
+
+### HABPanel usage information.
+	This is the most commonly used UI to interact with items in OpenHAB. 
+	1. The UI is organized into different dashboards (for eg. ground floor, upper floor)
+	2. Dashboards contains widgets, which can control Items, display data from them or navigate to another dashboard.
+	3. By default, the dashboards are persisted into the local web storage, which means, its browser and device specific. Persistance can be changed, in the advanced settings, to save to the OpenHAB configuration file (Recommended). It stores them in **userdata/config/org/openhab/habpanel.config**. If you change the config file to a new one, you should choose in the advanced settings, to load that panel configuration.
+
+### MQTT
+	1. Install and configure MQTT broker, I used [Mosquitto](http://www.eclipse.org/mosquitto/download/) for this.
+	2. To enable MQTT in OpenHAB, you need to install MQTT binding, and configure it.
+	3. Configuration files are located in **conf/services**  **mqtt.cfg** contains the broker connection information, **mqtt-eventbus.cfg** contains the eventbus configuration informations.
+	4. After setting up the configuration files, restart/start OpenHAB (Make sure MQTT broker is running)
