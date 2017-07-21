@@ -73,7 +73,7 @@ Logs from the OpenHAB logger. Logs form your binding should be also be here.
 
 
 ### MQTT
-1. Install and configure MQTT broker, I used [Mosquitto](http://www.eclipse.org/mosquitto/download/) for this.
+1. Install and configure MQTT broker, I used [Mosquitto](http://www.eclipse.org/mosquitto/download/) for this. Configure port to be 1183 instead of the default 1883.
 2. To enable MQTT in OpenHAB, you need to install MQTT binding, and configure it.
 3. Configuration files are located in **conf/services**  **mqtt.cfg** contains the broker connection information, **mqtt-eventbus.cfg** contains the eventbus configuration informations.
 4. After setting up the configuration files, restart/start OpenHAB (Make sure MQTT broker is running)
