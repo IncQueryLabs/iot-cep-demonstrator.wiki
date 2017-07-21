@@ -53,6 +53,25 @@ This is the most commonly used UI to interact with items in OpenHAB.
 2. Dashboards contains widgets, which can control Items, display data from them or navigate to another dashboard.
 3. By default, the dashboards are persisted into the local web storage, which means, its browser and device specific. Persistance can be changed, in the advanced settings, to save to the OpenHAB configuration file (Recommended). It stores them in **userdata/config/org/openhab/habpanel.config**. If you change the config file to a new one, you should choose in the advanced settings, to load that panel configuration from the config file.
 
+### Logs
+
+Logfiles are located in **userdata/logs** 
+
+#### events.log
+Contains the logs from the ESH events, example:
+	2017-07-20 17:26:51.405 [ItemCommandEvent          ] - Item 'mqttSwitch' received command ON
+	2017-07-21 13:34:08.426 [ItemStateChangedEvent     ] - WeatherInformation_Temperature changed from 27 to 28
+	2017-07-21 13:34:08.430 [ItemStateChangedEvent     ] - WeatherInformation_Humidity changed from 60 to 57
+	2017-07-21 13:34:08.431 [ItemStateChangedEvent     ] - WeatherInformation_Pressure changed from 996.00 to 995.00
+
+#### openhab.log
+Logs from the OpenHAB logger. Logs form your binding should be also be here.
+	2017-07-20 15:50:06.982 [ERROR] [core.karaf.internal.FeatureInstaller] - Failed installing 'openhab-misc-hueemulation': Error restarting bundles
+	2017-07-20 17:21:33.358 [INFO ] [penhab.io.transport.mqtt.MqttService] - MQTT Service initialization completed.
+	2017-07-21 11:42:07.039 [INFO ] [panel.internal.HABPanelDashboardTile] - Started HABPanel at /habpanel
+
+
+
 ### MQTT
 1. Install and configure MQTT broker, I used [Mosquitto](http://www.eclipse.org/mosquitto/download/) for this.
 2. To enable MQTT in OpenHAB, you need to install MQTT binding, and configure it.
